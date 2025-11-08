@@ -1,0 +1,301 @@
+luas_rumah,jumlah_kamar,usia_bangunan,lokasi,dekat_jalan_raya,harga
+114.0,1.0,17,Pusat Kota,Tidak,1007683.0
+95.0,4.0,28,Pusat Kota,YA,1302507.0
+119.0,2.0,20,Pinggiran,Tidak,1221902.0
+145.0,5.0,24,Pusat Kota,Tidak,1851449.0
+92.0,1.0,5,Pusat Kota,tidak,1109389.0
+,,2,,Ya,
+147.0,1.0,6,Pinggiran,Ya,1503485.0
+123.0,3.0,21,Pusat Kota,Ya,1361977.0
+85.0,4.0,2,Pinggiran,tidak,1263371.0
+,,13,,Ya,
+86.0,1.0,11,Pusat Kota,Ya,903778.0
+86.0,6.0,11,Desa,Ya,1664240.0
+107.0,5.0,16,Pinggiran,Ya,1573982.0
+42.0,4.0,11,Pinggiran,Ya,971683.0
+48.0,1.0,19,Pinggiran,Tidak,336822.0
+83.0,5.0,15,Desa,Tidak,1215097.0
+69.0,1.0,25,Pinggiran,Ya,676706.0
+109.0,3.0,23,Pinggiran,Ya,1196855.0
+72.0,1.0,23,Pinggiran,Ya,670944.0
+57.0,6.0,16,Pusat Kota,Ya,1218616.0
+143.0,1.0,11,Pusat Kota,Tidak,1371559.0
+93.0,1.0,22,Pinggiran,ya,660766.0
+102.0,6.0,16,Pinggiran,Ya,1525153.0
+57.0,4.0,8,Pinggiran,Tidak,1131544.0
+83.0,1.0,4,Pusat Kota,Ya,585212.0
+103.0,6.0,8,Pinggiran,YA,1714285.0
+65.0,5.0,4,Pusat Kota,ya,1241413.0
+111.0,3.0,24,Pinggiran,Tidak,1159123.0
+81.0,3.0,25,Pinggiran,Ya,957004.0
+91.0,1.0,3,Pinggiran,tidak,795198.0
+81.0,4.0,3,Pinggiran,Ya,1356380.0
+155.0,4.0,27,Pinggiran,Ya,1849359.0
+99.0,5.0,29,Pinggiran,Ya,1342140.0
+68.0,1.0,18,Pinggiran,Ya,626041.0
+124.0,3.0,29,Pusat Kota,tidak,1190993.0
+63.0,4.0,26,Pinggiran,ya,1059844.0
+106.0,1.0,19,Pinggiran,Ya,986760.0
+41.0,4.0,19,Pinggiran,Tidak,809379.0
+60.0,6.0,21,Pinggiran,tidak,1276350.0
+105.0,4.0,5,Desa,YA,1407498.0
+122.0,3.0,18,Desa,Tidak,1206523.0
+105.0,2.0,28,Pusat Kota,tidak,1123680.0
+96.0,5.0,10,Pusat Kota,tidak,1406643.0
+90.0,5.0,29,Pinggiran,ya,1264188.0
+55.0,3.0,22,Pusat Kota,Ya,767966.0
+,,21,,Tidak,
+86.0,1.0,6,Desa,YA,760695.0
+131.0,4.0,1,Pusat Kota,Ya,1486825.0
+110.0,3.0,5,Pusat Kota,YA,1234040.0
+47.0,5.0,9,Pusat Kota,Ya,1114931.0
+109.0,4.0,12,Pinggiran,Ya,1587180.0
+88.0,5.0,26,Pinggiran,Ya,1223206.0
+79.0,1.0,14,Pusat Kota,Ya,608279.0
+118.0,5.0,2,Desa,tidak,1562992.0
+130.0,5.0,17,Pinggiran,YA,1574062.0
+127.0,2.0,14,Pusat Kota,YA,1342455.0
+74.0,2.0,26,Pinggiran,Tidak,881575.0
+,,13,,Ya,
+109.0,2.0,27,Pusat Kota,Tidak,999582.0
+129.0,5.0,9,Pusat Kota,Tidak,1880291.0
+85.0,3.0,26,Pusat Kota,Tidak,1013912.0
+94.0,5.0,25,Pusat Kota,Ya,1464154.0
+66.0,3.0,15,Desa,Tidak,861684.0
+64.0,3.0,25,Desa,Tidak,840539.0
+124.0,2.0,22,Pusat Kota,tidak,1083012.0
+140.0,4.0,15,Pusat Kota,YA,1695339.0
+97.0,1.0,24,Pusat Kota,Tidak,821275.0
+130.0,2.0,11,Pusat Kota,Tidak,1213434.0
+110.0,2.0,16,Desa,ya,1029511.0
+80.0,4.0,29,Pusat Kota,Ya,1224276.0
+110.0,1.0,17,Pusat Kota,YA,1102733.0
+730.0,5.0,26,Pusat Kota,YA,5312847.0
+98.0,6.0,4,Pinggiran,Tidak,1669420.0
+146.0,6.0,1,Pusat Kota,Ya,2095009.0
+21.0,5.0,8,Pinggiran,Ya,889842.0
+124.0,2.0,17,Pusat Kota,Tidak,1073056.0
+102.0,1.0,3,Pinggiran,Ya,985229.0
+91.0,2.0,29,Pinggiran,YA,715968.0
+102.0,3.0,20,Pusat Kota,Ya,1107385.0
+40.0,2.0,15,Pinggiran,Ya,585434.0
+93.0,2.0,15,Desa,tidak,1016999.0
+110.0,5.0,24,Desa,ya,1445194.0
+144.0,5.0,22,Pinggiran,Ya,1755325.0
+84.0,5.0,14,Pinggiran,Ya,1304493.0
+75.0,6.0,26,Desa,Ya,1361772.0
+84.0,3.0,28,Pinggiran,Tidak,979856.0
+127.0,5.0,23,Pusat Kota,Ya,1704477.0
+109.0,1.0,14,Desa,Tidak,910648.0
+84.0,6.0,24,Pusat Kota,tidak,1481871.0
+115.0,4.0,2,Pinggiran,Ya,1550561.0
+102.0,1.0,13,Pusat Kota,YA,916863.0
+129.0,1.0,26,Pusat Kota,tidak,1031231.0
+78.0,5.0,14,Pusat Kota,Ya,1318451.0
+90.0,4.0,27,Pinggiran,YA,1245139.0
+88.0,4.0,24,Pusat Kota,Tidak,1251134.0
+56.0,6.0,19,Pusat Kota,tidak,1398229.0
+108.0,4.0,7,Pusat Kota,Tidak,1349797.0
+107.0,3.0,3,Pinggiran,Tidak,1255799.0
+100.0,5.0,15,Desa,Tidak,1345922.0
+92.0,4.0,23,Pinggiran,YA,1295480.0
+57.0,6.0,14,Pinggiran,ya,1259239.0
+87.0,3.0,11,Desa,Tidak,1107495.0
+89.0,2.0,15,Pinggiran,YA,888652.0
+75.0,2.0,28,Pusat Kota,Ya,733863.0
+95.0,3.0,13,Pusat Kota,Ya,1242855.0
+112.0,6.0,18,Pusat Kota,Ya,1761538.0
+156.0,3.0,26,Pusat Kota,Ya,1559078.0
+105.0,5.0,6,Pinggiran,Ya,1621425.0
+107.0,5.0,3,Pinggiran,tidak,1654192.0
+,,19,,Ya,
+42.0,4.0,15,Pinggiran,Tidak,743473.0
+99.0,6.0,25,Pinggiran,Ya,1495067.0
+101.0,2.0,23,Pusat Kota,YA,885757.0
+173.0,4.0,5,Desa,tidak,2052154.0
+94.0,4.0,28,Pinggiran,Tidak,1319049.0
+109.0,5.0,10,Pusat Kota,YA,1698909.0
+98.0,1.0,7,Pinggiran,Ya,737435.0
+64.0,1.0,25,Pinggiran,YA,622712.0
+134.0,3.0,17,Pinggiran,Ya,1613975.0
+122.0,5.0,7,Pinggiran,tidak,1779959.0
+123.0,4.0,22,Pinggiran,Ya,1301901.0
+72.0,6.0,26,Pinggiran,Tidak,1487463.0
+142.0,1.0,12,Pusat Kota,ya,1229335.0
+57.0,4.0,25,Pusat Kota,Ya,912408.0
+117.0,1.0,17,Pusat Kota,Ya,1037087.0
+165.0,1.0,13,Pinggiran,Ya,1321079.0
+70.0,1.0,20,Pusat Kota,Ya,610222.0
+83.0,6.0,25,Desa,Tidak,1568634.0
+102.0,5.0,4,Pinggiran,Ya,1595791.0
+84.0,6.0,10,Desa,Ya,1526672.0
+53.0,2.0,3,Desa,Ya,716168.0
+102.0,4.0,9,Desa,YA,1276488.0
+68.0,5.0,13,Desa,Ya,1217000.0
+114.0,5.0,18,Pinggiran,Ya,1441256.0
+72.0,5.0,15,Pinggiran,Ya,1332795.0
+146.0,5.0,4,Pusat Kota,Tidak,1723143.0
+76.0,6.0,15,Pusat Kota,YA,1501392.0
+90.0,5.0,22,Pinggiran,Ya,1438352.0
+124.0,3.0,2,Pinggiran,Ya,1537501.0
+63.0,4.0,15,Pusat Kota,ya,1035948.0
+106.0,5.0,8,Pinggiran,ya,1631330.0
+139.0,4.0,8,Desa,Ya,1659220.0
+51.0,3.0,17,Pinggiran,ya,678064.0
+105.0,3.0,12,Pinggiran,tidak,1352458.0
+107.0,4.0,19,Desa,Ya,1353249.0
+123.0,1.0,10,Desa,ya,971239.0
+62.0,2.0,9,Pinggiran,ya,713654.0
+60.0,1.0,5,Desa,Tidak,570814.0
+115.0,1.0,6,Desa,Ya,1076935.0
+108.0,6.0,20,Desa,Ya,1851763.0
+107.0,1.0,26,Pusat Kota,YA,917793.0
+110.0,5.0,2,Pinggiran,tidak,1636547.0
+,,27,,Tidak,
+106.0,6.0,24,Pusat Kota,Tidak,1706311.0
+108.0,3.0,27,Pinggiran,Tidak,1199339.0
+78.0,1.0,13,Pinggiran,Tidak,670647.0
+155.0,3.0,6,Desa,Ya,1685296.0
+114.0,4.0,5,Pusat Kota,Ya,1481688.0
+64.0,2.0,25,Desa,YA,694314.0
+119.0,6.0,1,Pinggiran,Ya,1952152.0
+70.0,4.0,21,Pinggiran,YA,1011774.0
+123.0,4.0,22,Desa,Ya,1515083.0
+134.0,5.0,21,Pinggiran,Ya,1792915.0
+75.0,2.0,6,Pusat Kota,Ya,817030.0
+128.0,4.0,6,Desa,Tidak,1528190.0
+112.0,4.0,23,Pusat Kota,tidak,1368972.0
+124.0,2.0,16,Pusat Kota,Ya,1175069.0
+156.0,2.0,4,Desa,YA,1620186.0
+92.0,4.0,11,Pusat Kota,Tidak,1200858.0
+77.0,2.0,24,Pinggiran,YA,801477.0
+73.0,4.0,23,Pusat Kota,Ya,1272683.0
+75.0,4.0,9,Desa,YA,1188044.0
+97.0,5.0,23,Pusat Kota,ya,1457343.0
+110.0,1.0,3,Desa,Ya,1107854.0
+108.0,4.0,19,Pinggiran,Ya,1331964.0
+,,8,,YA,
+100.0,6.0,5,Pinggiran,tidak,1689120.0
+143.0,1.0,4,Desa,Ya,1295232.0
+92.0,1.0,24,Pinggiran,ya,636543.0
+181.0,1.0,6,Pusat Kota,tidak,1598005.0
+118.0,5.0,2,Pinggiran,YA,1769588.0
+74.0,4.0,20,Pinggiran,tidak,1018964.0
+,,28,,ya,
+114.0,4.0,11,Pinggiran,Tidak,1528381.0
+93.0,5.0,4,Pinggiran,Ya,1520934.0
+121.0,5.0,15,Pusat Kota,Ya,1697480.0
+114.0,6.0,6,Pinggiran,ya,1762415.0
+97.0,3.0,22,Pinggiran,ya,1025799.0
+74.0,5.0,17,Pusat Kota,Ya,1221228.0
+54.0,6.0,24,Desa,YA,1165115.0
+86.0,2.0,6,Pinggiran,ya,951579.0
+125.0,3.0,19,Pinggiran,Tidak,1442461.0
+106.0,5.0,25,Desa,Tidak,1368052.0
+62.0,1.0,2,Pinggiran,Tidak,647540.0
+105.0,2.0,15,Desa,Ya,979927.0
+111.0,2.0,11,Pinggiran,Ya,1073796.0
+,,8,,Ya,
+104.0,2.0,26,Pinggiran,Ya,906804.0
+101.0,3.0,19,Pinggiran,Tidak,1221739.0
+65.0,5.0,13,Pinggiran,Tidak,1096826.0
+110.0,5.0,12,Pusat Kota,Ya,1623358.0
+116.0,1.0,5,Pusat Kota,ya,929037.0
+132.0,6.0,6,Pusat Kota,Ya,1876574.0
+,,26,,tidak,
+58.0,2.0,22,Pinggiran,tidak,790683.0
+71.0,1.0,4,Pusat Kota,Ya,664998.0
+115.0,3.0,19,Pinggiran,Tidak,1306196.0
+115.0,5.0,20,Pinggiran,Ya,1666325.0
+115.0,2.0,1,Pinggiran,Tidak,1269503.0
+215.0,1.0,20,Desa,Tidak,1748122.0
+117.0,6.0,17,Pinggiran,Ya,1691109.0
+670.0,3.0,12,Pinggiran,Tidak,4594344.0
+128.0,3.0,15,Pinggiran,Ya,1489456.0
+119.0,1.0,1,Pusat Kota,Ya,1234256.0
+90.0,5.0,26,Desa,Tidak,1205020.0
+122.0,1.0,14,Pusat Kota,Ya,955750.0
+76.0,2.0,6,Pusat Kota,Tidak,970953.0
+92.0,1.0,5,Pinggiran,Tidak,736877.0
+,,11,,tidak,
+102.0,1.0,4,Desa,Ya,928805.0
+169.0,5.0,13,Pinggiran,Tidak,1995326.0
+43.0,6.0,11,Desa,Tidak,1205434.0
+120.0,4.0,3,Pinggiran,Ya,1437370.0
+51.0,1.0,1,Pinggiran,tidak,618921.0
+85.0,5.0,6,Desa,ya,1535170.0
+132.0,5.0,18,Pusat Kota,Tidak,1785646.0
+,,24,,ya,
+67.0,3.0,10,Pusat Kota,tidak,812957.0
+78.0,5.0,5,Pinggiran,tidak,1229033.0
+120.0,5.0,23,Pusat Kota,ya,1488628.0
+78.0,5.0,10,Pinggiran,ya,1323017.0
+106.0,5.0,12,Pusat Kota,Ya,1547072.0
+101.0,2.0,2,Desa,Ya,1167475.0
+,,13,,Tidak,
+164.0,3.0,8,Desa,Ya,1826896.0
+595.0,1.0,2,Pusat Kota,Tidak,3442656.0
+39.0,5.0,20,Pinggiran,Ya,935853.0
+,,1,,Ya,
+400.0,1.0,5,Pusat Kota,ya,2594793.0
+125.0,6.0,9,Pusat Kota,tidak,1830992.0
+76.0,1.0,17,Pinggiran,Ya,671398.0
+96.0,3.0,9,Pinggiran,Tidak,1203688.0
+115.0,5.0,11,Pinggiran,YA,1541944.0
+125.0,5.0,15,Pinggiran,Ya,1652425.0
+63.0,4.0,24,Pusat Kota,YA,1053225.0
+89.0,6.0,6,Pusat Kota,Ya,1643127.0
+85.0,1.0,23,Pusat Kota,Ya,776848.0
+80.0,1.0,3,Desa,tidak,682585.0
+152.0,2.0,17,Pusat Kota,Ya,1412073.0
+112.0,4.0,5,Pusat Kota,Tidak,1439288.0
+62.0,2.0,28,Pusat Kota,YA,690014.0
+127.0,2.0,12,Desa,Ya,1282852.0
+163.0,2.0,18,Desa,Tidak,1526434.0
+130.0,6.0,14,Pinggiran,tidak,2067258.0
+54.0,6.0,21,Pinggiran,Ya,1203735.0
+85.0,3.0,24,Pinggiran,YA,977374.0
+138.0,3.0,11,Pusat Kota,Tidak,1406460.0
+78.0,2.0,9,Desa,Tidak,755972.0
+113.0,4.0,2,Pinggiran,Tidak,1396374.0
+123.0,1.0,12,Pinggiran,Ya,1016505.0
+72.0,6.0,3,Pinggiran,tidak,1565805.0
+98.0,4.0,3,Pinggiran,tidak,1372133.0
+2.0,5.0,1,Pinggiran,Tidak,776466.0
+69.0,6.0,8,Desa,ya,1404298.0
+92.0,6.0,22,Desa,Tidak,1555224.0
+62.0,3.0,28,Pinggiran,Tidak,918165.0
+,,29,,Tidak,
+57.0,1.0,8,Pusat Kota,Tidak,663466.0
+86.0,5.0,11,Pinggiran,Tidak,1181796.0
+103.0,5.0,9,Pusat Kota,ya,1531256.0
+143.0,6.0,5,Pinggiran,Tidak,2194352.0
+56.0,2.0,14,Desa,Ya,732452.0
+134.0,3.0,28,Pinggiran,Ya,1411844.0
+100.0,3.0,3,Pinggiran,Tidak,1395155.0
+70.0,6.0,21,Pusat Kota,ya,1298754.0
+113.0,4.0,5,Pusat Kota,Tidak,1513717.0
+105.0,2.0,5,Pinggiran,Tidak,1161249.0
+81.0,6.0,19,Pusat Kota,Tidak,1411207.0
+102.0,2.0,27,Pusat Kota,Tidak,946271.0
+88.0,2.0,14,Pinggiran,Ya,890497.0
+103.0,2.0,26,Pinggiran,Tidak,1000985.0
+119.0,6.0,4,Pinggiran,ya,1875735.0
+147.0,3.0,25,Pusat Kota,YA,1510858.0
+62.0,3.0,13,Pinggiran,Tidak,937756.0
+163.0,2.0,10,Pinggiran,Ya,1396468.0
+41.0,4.0,25,Pinggiran,Ya,785539.0
+95.0,1.0,18,Pinggiran,Ya,738126.0
+117.0,6.0,8,Pusat Kota,Tidak,1820137.0
+108.0,1.0,8,Pinggiran,Ya,996953.0
+81.0,4.0,7,Pinggiran,Tidak,1203750.0
+93.0,6.0,8,Desa,Tidak,1644822.0
+85.0,2.0,14,Pinggiran,Ya,989825.0
+82.0,3.0,19,Pinggiran,Tidak,1006158.0
+125.0,1.0,29,Pinggiran,Ya,920864.0
+110.0,5.0,6,Pinggiran,Tidak,1473499.0
+79.0,5.0,1,Desa,Ya,1379888.0
+126.0,4.0,23,Pinggiran,YA,1512349.0
+109.0,2.0,15,Pinggiran,Ya,1019438.0
+124.0,1.0,1,Pinggiran,tidak,1195061.0
+118.0,2.0,25,Pinggiran,Tidak,1082283.0
